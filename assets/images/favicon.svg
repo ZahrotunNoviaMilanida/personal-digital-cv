@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2878FF"/>
+      <stop offset="100%" stop-color="#00D9FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#080D1A" stroke="url(#grad)" stroke-width="3"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="24" font-weight="700" fill="#F1F5FF" letter-spacing="1">ZN</text>
+</svg>

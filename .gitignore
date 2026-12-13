@@ -1,0 +1,14 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs & Temp
+*.log
+*.tmp
+
+# Vercel & Local Cache
+.vercel/
+node_modules/

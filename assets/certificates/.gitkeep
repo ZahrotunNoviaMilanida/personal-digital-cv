@@ -1,0 +1,2 @@
+# Letakkan file sertifikat asli di folder ini (PDF, JPG, atau PNG).
+# Kemudian aktifkan path file pada objek CERTIFICATE_FILES di js/script.js.

@@ -1,0 +1,3 @@
+# Letakkan file PDF CV asli dengan nama:
+# CV-Zahrotun-Novia-Milanida.pdf
+# Lalu ubah CV_CONFIG.available menjadi true di js/script.js untuk mengaktifkan tombol Download CV.
